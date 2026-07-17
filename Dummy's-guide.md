@@ -1,5 +1,10 @@
 # Dummy's guide to ICL Light Stage
 
+This page is intended to give a quick overview of the system, for those wanting to maintain or improve upon the light stage in future.
+
+> [!NOTE]
+> For researchers or anyone wanting to interact with the light stage, but not work on it directly, it may be more useful look at the documentation for the python connector, [pylightstage][pylightstage].
+
 ## Hardware
 
 - Power Supplies: Philips PDS-70mr. [Datasheet][pds-70mr-datasheet].
