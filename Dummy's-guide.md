@@ -28,7 +28,7 @@ Yes they start from zero, yes this is valid (because the subnet mask is `/8`), a
 
 ### Modifying configuration
 
-To change the configuration of a PDS, or remap fixtures (after replacing a fixture, it needs to have its DMX address programmed), one must use the Philips QuickPlay Pro software.
+To change the configuration of a PDS, or remap fixtures (after replacing a fixture, it needs to have its DMX address programmed), one must use the Philips QuickPlay Pro software. See [this page](../Configuring-PDS-and-fixtures).
 
 ## Software
 
