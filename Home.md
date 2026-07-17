@@ -7,7 +7,7 @@ Welcome to the lightstage-server-rs wiki!
 
 ## Documentation
 
-[Dummy's-guide](/lightstageurop/lightstage-server-rs/wiki/Dummy's-guide)
+[Dummy's-guide](../Dummy's-guide)
 
 ## Other documentation
 
