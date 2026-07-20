@@ -2,8 +2,10 @@ Welcome to the lightstage-server-rs wiki!
 
 ## History
 
-- 2018: Something happened. [Paper][LightStage-MAM2018].
+- 2018: Something happened.
+  - [Paper][LightStage-MAM2018].
 - 2026: Something happened.
+  - UROP students: [Thomas Aldrian](mailto:thomas.aldrian24@imperial.ac.uk) and Ethan Jiang
 
 ## Documentation
 
