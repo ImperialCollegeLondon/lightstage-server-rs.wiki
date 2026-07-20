@@ -41,6 +41,19 @@ To change the configuration of a PDS, or remap fixtures (after replacing a fixtu
 
 The pi runs the lsserver binary, which sends network packets to the PDSs, and provides various APIs for other tools to call into and control the light stage. Eg, our python connector, [pylightstage][pylightstage].
 
+### Light Stage Modes
+
+- **Demo**
+  - a pleasant smooth colour fading pattern, useful for showing off the light stage and making people impressed
+- **Manual**
+  - Fixtures' colours are static, and can be updated via the api. Cameras can also be triggered at arbitrary times via the api.
+  - This mode can be used for a 'streaming'-like interface. ie. `send frame -> trigger -> send frame -> trigger`. Possible for DSLRs, but timing will not be robust enough to synchronise frames for video recording / machine vision cameras.
+  - Good for debugging or experimenting with the api or `pylightstage`.
+- **Playback**
+  - A sequence of frames is pre-calculated and uploaded to the server via the api, which will then run the sequence and trigger the cameras.
+- **OLAT**
+  - Batteries-included OLAT sequence. Very simple.
+
 [pds-70mr-datasheet]: https://www.docs.colorkinetics.com/support/datasheets/PDS-70mr_24V_Product_Guide.pdf
 [iw-mr-g3-product-guide]: https://www.docs.colorkinetics.com/support/datasheets/iW_MR_gen3_ProductGuide.pdf
 [icolor-mr-g3-product-guide]: https://www.colorkinetics.com/b-dam/color-kinetics/products/icolormrgen3/downloads/icolor_mr_gen3_productguide.pdf
