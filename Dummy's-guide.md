@@ -9,6 +9,7 @@ This page is intended to give a quick overview of the system, for those wanting 
 
 - Power Supplies: Philips PDS-70mr. [Datasheet][pds-70mr-datasheet].
 - Fixtures: Philips iColor ([info][icolor-mr-g3-product-guide]) and iW mr gen3 ([info][iw-mr-g3-product-guide]).
+  - These are 'Philips MR16', or more generically known as GU5.3 socket.
 
 Each one of 12 logical 'arcs' has 14 colour and 14 white fixtures. The arcs are numbered 0-11, going clockwise around the sphere and starting opposite the door.
 
