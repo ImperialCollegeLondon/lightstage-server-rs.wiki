@@ -1,0 +1,44 @@
+# Raspberry Pi - `lightstagepi`
+
+The Raspberry Pi 3B is running [OpenSUSE Leap Micro][leapmicro], a stable-release, immutable distro which should be familiar enough to anyone used to SLE/OpenSUSE Leap.
+
+It is provisioned using ignition / combustion scripts from a USB stick on first boot.
+
+## (Re)installation
+
+Should anything break or a reinstall is required:
+
+1. Grab an ISO from [get.opensuse.org/][leapmicro].
+2. Flash ISO to SD card.
+3. Use the [fuel-ignition editor][fuel-ignition-editor] to create the initial provisioning configuration
+    - Upload [lightstagepi-fuel-ignition.json][lightstagepi-fuel-ignition.json] from this repo
+    - Hit `Download generated Image`
+    - Flash this to a USB drive
+4. Boot the pi for the first time with the SD card and USB drive inserted.
+5. Navigate to <https://10.37.211.100:9090/> and log in with user `lsserver`.
+
+## Networking
+
+Predictable naming is enabled. The device `eno1` should be the onboard NIC, and all other devices should be named `enxabcdef123456`, as in their mac address.
+
+The name `eno1` is not special and is also based off the mac address, as set by a custom rule `/etc/systemd/network/10-eno1.link`.
+I couldn't think of a better way to do this, because the pi is stupid and onboard/slot/path naming doesn't work.
+Yes, this will break if you replace the pi, however...
+
+### DoC internet access
+
+Internet access via the DoC network is also based on mac address so you'd have to go through the prereg flow again anyway.
+The easiest way to do that is to spoof your laptop's MAC to that of the new pi, plug in ethernet and follow the prereg prompt.
+
+Alternatively, change the mac of the new pi to that of the old one (that being `b8:27:eb:a0:eb:5e`).
+This should keep working. As it's registered to my (Thomas Aldrian <thomas.aldrian24@imperial.ac.uk>) account, I guess this might stop working when I graduate? Honestly I don't know.
+
+[lightstagepi-fuel-ignition.json]: https://github.com/lightstageurop/lightstage-server-rs/dist/lightstagepi-fuel-ignition.json
+[leapmicro]: https://get.opensuse.org/leapmicro/
+[fuel-ignition-editor]: https://opensuse.github.io/fuel-ignition/edit
+
+## `lsserver`
+
+There is a systemd service `lsserver.service` that runs the binary from `/opt/lsserver/lsserver`.
+
+This will eventually update itself in place from GitHub releases. When I can be bothered to set that up...
