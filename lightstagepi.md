@@ -33,12 +33,12 @@ The easiest way to do that is to spoof your laptop's MAC to that of the new pi, 
 Alternatively, change the mac of the new pi to that of the old one (that being `b8:27:eb:a0:eb:5e`).
 This should keep working. As it's registered to my (Thomas Aldrian <thomas.aldrian24@imperial.ac.uk>) account, I guess this might stop working when I graduate? Honestly I don't know.
 
-[lightstagepi-fuel-ignition.json]: https://github.com/lightstageurop/lightstage-server-rs/tree/master/dist/lightstagepi-fuel-ignition.json
-[leapmicro]: https://get.opensuse.org/leapmicro/
-[fuel-ignition-editor]: https://opensuse.github.io/fuel-ignition/edit
-
 ## `lsserver`
 
 There is a systemd service `lsserver.service` that runs the binary from `/opt/lsserver/lsserver`.
 
 This will eventually update itself in place from GitHub releases. When I can be bothered to set that up...
+
+[lightstagepi-fuel-ignition.json]: https://github.com/lightstageurop/lightstage-server-rs/tree/master/dist/lightstagepi-fuel-ignition.json
+[leapmicro]: https://get.opensuse.org/leapmicro/
+[fuel-ignition-editor]: https://opensuse.github.io/fuel-ignition/edit
