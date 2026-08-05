@@ -42,3 +42,11 @@ This will eventually update itself in place from GitHub releases. When I can be 
 [lightstagepi-fuel-ignition.json]: https://github.com/lightstageurop/lightstage-server-rs/tree/master/dist/lightstagepi-fuel-ignition.json
 [leapmicro]: https://get.opensuse.org/leapmicro/
 [fuel-ignition-editor]: https://opensuse.github.io/fuel-ignition/edit
+
+## Permissions and groups and stuff
+
+```
+groupadd wheel
+groupadd -r gpio
+usermod -aG wheel,gpio lsserver
+```
