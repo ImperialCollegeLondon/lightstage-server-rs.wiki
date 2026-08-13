@@ -37,7 +37,9 @@ This should keep working. As it's registered to my (Thomas Aldrian <thomas.aldri
 
 There is a systemd service `lsserver.service` that runs the binary from `/opt/lsserver/lsserver`.
 
-This will eventually update itself in place from GitHub releases. When I can be bothered to set that up...
+The service will restart the server if it quits. For example, if the PDSs aren't plugged in, `lsserver` will keep restarting until they are.
+
+The binary will update itself in-place from GitHub releases every time it restarts. Sometimes it fails because GitHub is stupid and has pretty low rate-limits on their API.
 
 [lightstagepi-fuel-ignition.json]: https://github.com/lightstageurop/lightstage-server-rs/tree/master/dist/lightstagepi-fuel-ignition.json
 [leapmicro]: https://get.opensuse.org/leapmicro/
