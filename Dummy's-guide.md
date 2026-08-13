@@ -52,6 +52,7 @@ The pi runs the lsserver binary, which sends network packets to the PDSs, and pr
   - Good for debugging or experimenting with the api or `pylightstage`.
 - **Playback**
   - A sequence of frames is pre-calculated and uploaded to the server via the api, which will then run the sequence and trigger the cameras.
+  - For example usage, see [pylightstage/examples/20_playback.py][examples_playback].
 - **OLAT**
   - Batteries-included OLAT sequence. Very simple.
 
@@ -60,3 +61,4 @@ The pi runs the lsserver binary, which sends network packets to the PDSs, and pr
 [icolor-mr-g3-product-guide]: https://www.colorkinetics.com/b-dam/color-kinetics/products/icolormrgen3/downloads/icolor_mr_gen3_productguide.pdf
 [kinet-whitepaper]: https://colorkinetics.helpdocs.io/article/umxjxmoc7a-ki-net-ethernet-protocol-whitepaper
 [pylightstage]: https://github.com/lightstageurop/pylightstage
+[examples_playback]: https://github.com/lightstageurop/pylightstage/blob/main/examples/20_playback.py
