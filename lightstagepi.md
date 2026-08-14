@@ -1,6 +1,6 @@
 # Raspberry Pi - `lightstagepi`
 
-The Raspberry Pi 3B is running [OpenSUSE Leap Micro][leapmicro], a stable-release, immutable distro which should be familiar enough to anyone used to SLE/OpenSUSE Leap.
+The Raspberry Pi 3B is running [OpenSUSE Leap Micro][leapmicro], a stable-release, immutable distro which should be familiar enough to anyone used to SLE/OpenSUSE Leap. It uses transactional-update and should be binary compatible with Leap, so you can install packages from the Leap repos too if anything is missing (but you shouldn't need to).
 
 It is provisioned using ignition / combustion scripts from a USB stick on first boot.
 
@@ -15,9 +15,20 @@ Should anything break or a reinstall is required:
     - Hit `Download generated Image`
     - Flash this to a USB drive
 4. Boot the pi for the first time with the SD card and USB drive inserted.
-5. Navigate to <https://10.37.211.100:9090/> and log in with user `lsserver`.
+5. Navigate to <https://172.30.40.238:9090/> and log in with user `lsserver`.
+
+## Maintenance
+
+[Cockpit][cockpit] is a web interface for doing basic sysadmin tasks, and even has a terminal. It is enabled and can be accessed at `https://IP:9090`.
+
+Otherwise, SSH and SFTP work too. You may wish to add your own keys to authorized_keys.
 
 ## Networking
+
+- 10.37.211.100 - static IP on usbc NIC (`enx...`) connected to PDSs.
+- 172.30.40.238 - current DHCP lease on college LAN (onboard NIC `eno1`). May change I guess, although lease time seems to be **very** long.
+
+### Predictable NIC naming
 
 Predictable naming is enabled. The device `eno1` should be the onboard NIC, and all other devices should be named `enxabcdef123456`, as in their mac address.
 
@@ -27,7 +38,7 @@ Yes, this will break if you replace the pi, however...
 
 ### DoC internet access
 
-Internet access via the DoC network is also based on mac address so you'd have to go through the prereg flow again anyway.
+Internet access via the DoC network / college wide LAN is also based on mac address so you'd have to go through the prereg flow again anyway.
 The easiest way to do that is to spoof your laptop's MAC to that of the new pi, plug in ethernet and follow the prereg prompt.
 
 Alternatively, change the mac of the new pi to that of the old one (that being `b8:27:eb:a0:eb:5e`).
@@ -41,10 +52,6 @@ The service will restart the server if it quits. For example, if the PDSs aren't
 
 The binary will update itself in-place from GitHub releases every time it restarts. Sometimes it fails because GitHub is stupid and has pretty low rate-limits on their API.
 
-[lightstagepi-fuel-ignition.json]: https://github.com/lightstageurop/lightstage-server-rs/tree/master/dist/lightstagepi-fuel-ignition.json
-[leapmicro]: https://get.opensuse.org/leapmicro/
-[fuel-ignition-editor]: https://opensuse.github.io/fuel-ignition/edit
-
 ## Permissions and groups and stuff
 
 ```
@@ -52,3 +59,8 @@ groupadd wheel
 groupadd -r gpio
 usermod -aG wheel,gpio lsserver
 ```
+
+[lightstagepi-fuel-ignition.json]: https://github.com/lightstageurop/lightstage-server-rs/tree/master/dist/lightstagepi-fuel-ignition.json
+[leapmicro]: https://get.opensuse.org/leapmicro/
+[fuel-ignition-editor]: https://opensuse.github.io/fuel-ignition/edit
+[cockpit]: https://cockpit-project.org/
