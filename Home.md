@@ -7,6 +7,7 @@ To future users / maintainers / urop students: please keep me updated.
 - 2018: Something happened.
   - [Paper][LightStage-MAM2018].
   - Christos Kampouris and Alexandros Lattas were somehow involved.
+  - [This repo I can't access][lattas-light-stage-control]
 - 2019: UROP. midi shit wtf?
 - ???
 - 2026: Something happened.
@@ -30,3 +31,4 @@ See sidebar for more pages.
 [kinetrs-git-docs]: https://lightstageurop.github.io/lightstage-server-rs/kinetrs/index.html
 [lsserver-docs]: https://lightstageurop.github.io/lightstage-server-rs/lsserver/index.html
 [LightStage-MAM2018]: https://wp.doc.ic.ac.uk/rgi/wp-content/uploads/sites/74/2018/06/LightStage-MAM2018.pdf
+[lattas-light-stage-control]: https://github.com/lattas/light-stage-control
