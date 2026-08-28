@@ -16,6 +16,8 @@
   - IP addresses actually don't matter a whole lot, the new `lsserver` discovers PDSs based on label, not IP address. Provided no addresses overlap, and everything is in the range `10.37.0.0/16`, it should be fine.
 - Fixture and PDS configuration can be modified with QuickPlay Pro 2. 
 
----
+## Management Tool
 
-TODO
+- bit broken, but in different ways to QuickPlay Pro.
+- sometimes it claims to have discovered 999 lights. just keep retrying eventually it works correctly. or give up.
+- load the `.map` file instead of trying to rediscover all the lights every time, because it takes forever thanks to above point.
