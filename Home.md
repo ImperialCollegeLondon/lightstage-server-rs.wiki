@@ -12,6 +12,7 @@ To future users / maintainers / urop students: please keep me updated.
 - ???
 - 2026: Something happened.
   - UROP students: [Thomas Aldrian](mailto:thomas.aldrian24@imperial.ac.uk) and Ethan Jiang
+  - At the end of the UROP, all repos were transferred to the ICL org - [here](https://github.com/orgs/ImperialCollegeLondon/teams/rgi-lightstage) (college SSO required to view)
 
 ## Documentation (this wiki)
 
