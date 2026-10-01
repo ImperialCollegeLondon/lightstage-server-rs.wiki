@@ -8,7 +8,7 @@ To future users / maintainers / urop students: please keep me updated.
   - [Paper][LightStage-MAM2018].
   - Christos Kampouris and Alexandros Lattas were somehow involved.
   - [This repo I can't access][lattas-light-stage-control]
-- 2019: UROP. midi shit wtf?
+- 2019: UROP. midi files?
 - ???
 - 2026: Something happened.
   - UROP students: [Thomas Aldrian](mailto:thomas.aldrian24@imperial.ac.uk) and Ethan Jiang
