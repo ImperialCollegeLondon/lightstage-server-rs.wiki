@@ -29,7 +29,7 @@ See sidebar for more pages.
 
 [pylightstage]: https://github.com/lightstageurop/pylightstage
 [docs-rs-kinetrs]: https://docs.rs/kinetrs/latest/kinetrs/
-[kinetrs-git-docs]: https://lightstageurop.github.io/lightstage-server-rs/kinetrs/index.html
-[lsserver-docs]: https://lightstageurop.github.io/lightstage-server-rs/lsserver/index.html
+[kinetrs-git-docs]: https://imperialcollegelondon.github.io/lightstage-server-rs/kinetrs/index.html
+[lsserver-docs]: https://imperialcollegelondon.github.io/lightstage-server-rs/
 [LightStage-MAM2018]: https://wp.doc.ic.ac.uk/rgi/wp-content/uploads/sites/74/2018/06/LightStage-MAM2018.pdf
 [lattas-light-stage-control]: https://github.com/lattas/light-stage-control
